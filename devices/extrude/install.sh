@@ -66,10 +66,18 @@ server:
     serverRestartCommand: sudo systemctl restart octoprint
     systemRestartCommand: sudo reboot
     systemShutdownCommand: sudo shutdown -h now
-serial:
-  port: AUTO
-  baudrate: 115200
+# OctoPrint 2.0 layout: serial settings live under printerConnection and the
+# serial_connector plugin. ttyS0 is the Armbian console, so keep AUTO off ttyS*.
+printerConnection:
   autoconnect: true
+  preferred:
+    parameters:
+      port: AUTO
+      baudrate: 115200
+plugins:
+  serial_connector:
+    blocklistedPorts:
+      - /dev/ttyS*
 EOF
   chown $OP_USER:$OP_USER "$OP_HOME/.octoprint/config.yaml"
 fi

@@ -39,11 +39,21 @@ Neo. It is a standalone LAN host, not a Proxmox guest.
 - OctoPrint 2.0.1 (installed 2026-11-22) on Python 3.13.5.
 - Runs as user `octoprint` from the venv `/home/octoprint/oprint`, via
   `octoprint.service` (`octoprint serve --host 0.0.0.0 --port 5000`).
-- Config `/home/octoprint/.octoprint/config.yaml`. Initial settings: serial port
-  `AUTO`, 115200 baud, autoconnect; restart, reboot and shutdown commands through
-  `sudo` (`/etc/sudoers.d/octoprint` allows only those three).
-- The web admin account is created in OctoPrint's first-run wizard. Record it in
-  `extrude.env`.
+- Config `/home/octoprint/.octoprint/config.yaml`. Connection: port `AUTO`, 115200
+  baud, autoconnect (`printerConnection`). `plugins.serial_connector.blocklistedPorts`
+  is `/dev/ttyS*`, so autodetect never probes the onboard UARTs; `ttyS0` is the
+  Armbian serial console. The Ender's CH340 shows up as `/dev/ttyUSB0`. Restart,
+  reboot and shutdown commands go through `sudo` (`/etc/sudoers.d/octoprint` allows
+  only those three).
+- OctoPrint 2.0 moved the old top-level `serial:` settings into those two places and
+  migrates them once. Don't add `serial:` back, and don't `octoprint config remove
+  serial`: it leaves `serial: null`, which crashes the settings migration on every
+  start.
+- Web login: `admin`, password in `extrude.env`. Setup wizard done, usage tracking
+  off, online check and plugin blocklist on.
+- Printer profile `Ender 3 V2 Neo` (default): 220 x 220 x 250 mm, origin front left,
+  0.4 mm nozzle, one extruder, heated bed. The jog speeds are OctoPrint's defaults
+  (X/Y 6000, Z 200, E 300 mm/min).
 - Update OctoPrint from its own Software Update page, or
   `sudo -u octoprint /home/octoprint/oprint/bin/pip install -U OctoPrint`.
 - Logs: `journalctl -u octoprint`, `/home/octoprint/.octoprint/logs/`. The install
@@ -92,5 +102,10 @@ Neo. It is a standalone LAN host, not a Proxmox guest.
   boot. The unit is `Type=exec` for this reason.
 - `/tmp` is a 243 MB tmpfs. pip builds in `/home/octoprint/.cache/pip-build` instead.
 - `/var/log` is in zram (Armbian ramlog) and is lost on power loss. Shut down with
-  `sudo shutdown -h now`, or from OctoPrint, before pulling power; an unclean power-off
-  left the ext4 journal needing replay.
+  `sudo shutdown -h now`, or from OctoPrint, before pulling power.
+- Armbian mounts `/` with `commit=120`, so up to two minutes of writes are lost on a
+  power cut. On 2026-11-22 power went shortly after the setup wizard. `users.yaml`
+  came back as 222 NUL bytes and OctoPrint crash-looped
+  (`unacceptable character #x0000`). The fix was to move the file aside and recreate
+  the admin with `octoprint user add --admin`. If OctoPrint won't start after a power
+  cut, check `~/.octoprint/*.yaml` for NULs first.
