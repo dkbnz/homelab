@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-300 -300 12670 11160" width="1267" height="1116" font-family="Roboto, Helvetica, Arial, sans-serif">
+<rect x="-300" y="-300" width="12670" height="11160" fill="#111111"/>
+<rect x="0" y="9060" width="12070" height="1500" fill="#2a2219" stroke="#4a3b2a" stroke-width="30"/>
+<line x1="300" y1="9060" x2="300" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="600" y1="9060" x2="600" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="900" y1="9060" x2="900" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="1200" y1="9060" x2="1200" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="1500" y1="9060" x2="1500" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="1800" y1="9060" x2="1800" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="2100" y1="9060" x2="2100" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="2400" y1="9060" x2="2400" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="2700" y1="9060" x2="2700" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="3000" y1="9060" x2="3000" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="3300" y1="9060" x2="3300" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="3600" y1="9060" x2="3600" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="3900" y1="9060" x2="3900" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="4200" y1="9060" x2="4200" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="4500" y1="9060" x2="4500" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="4800" y1="9060" x2="4800" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="5100" y1="9060" x2="5100" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="5400" y1="9060" x2="5400" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="5700" y1="9060" x2="5700" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="6000" y1="9060" x2="6000" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="6300" y1="9060" x2="6300" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="6600" y1="9060" x2="6600" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="6900" y1="9060" x2="6900" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="7200" y1="9060" x2="7200" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="7500" y1="9060" x2="7500" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="7800" y1="9060" x2="7800" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="8100" y1="9060" x2="8100" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="8400" y1="9060" x2="8400" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="8700" y1="9060" x2="8700" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="9000" y1="9060" x2="9000" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="9300" y1="9060" x2="9300" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="9600" y1="9060" x2="9600" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="9900" y1="9060" x2="9900" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="10200" y1="9060" x2="10200" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="10500" y1="9060" x2="10500" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="10800" y1="9060" x2="10800" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="11100" y1="9060" x2="11100" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="11400" y1="9060" x2="11400" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="11700" y1="9060" x2="11700" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<line x1="12000" y1="9060" x2="12000" y2="10560" stroke="#3a2f22" stroke-width="20"/>
+<text x="11820" y="10310" text-anchor="end" font-size="300" fill="#7a6a55">Deck</text>
+<rect x="0" y="0" width="12070" height="9060" fill="#3a3a3a"/>
+<rect x="160" y="160" width="2610" height="3470" fill="#1c1c1c"/>
+<rect x="2860" y="160" width="2000" height="2360" fill="#1c1c1c"/>
+<rect x="4950" y="160" width="2140" height="2360" fill="#1c1c1c"/>
+<rect x="2860" y="2610" width="4230" height="1020" fill="#1c1c1c"/>
+<rect x="160" y="3720" width="3870" height="5180" fill="#1c1c1c"/>
+<rect x="4120" y="3720" width="2970" height="5180" fill="#1c1c1c"/>
+<rect x="7180" y="160" width="4730" height="8740" fill="#1c1c1c"/>
+<rect x="2770" y="2745" width="90" height="760" fill="#1c1c1c"/>
+<line x1="2815.0" y1="2750" x2="2815.0" y2="3500" stroke="#7d93b0" stroke-width="40"/>
+<rect x="3150" y="3625" width="550" height="100" fill="#1c1c1c"/>
+<line x1="3150" y1="3675.0" x2="3700" y2="3675.0" stroke="#7d93b0" stroke-width="40"/>
+<rect x="4300" y="3625" width="800" height="100" fill="#1c1c1c"/>
+<line x1="4300" y1="3675.0" x2="5100" y2="3675.0" stroke="#7d93b0" stroke-width="40"/>
+<rect x="7090" y="2745" width="90" height="760" fill="#1c1c1c"/>
+<line x1="7135.0" y1="2750" x2="7135.0" y2="3500" stroke="#7d93b0" stroke-width="40"/>
+<rect x="160" y="3720" width="2855" height="1480" fill="#232323" stroke="#3a3a3a" stroke-width="30"/>
+<text x="1587.5" y="4550.0" text-anchor="middle" font-size="240" fill="#6f6f6f">Wardrobe</text>
+<rect x="5100" y="3720" width="1990" height="1380" fill="#232323" stroke="#3a3a3a" stroke-width="30"/>
+<text x="6095.0" y="4500.0" text-anchor="middle" font-size="240" fill="#6f6f6f">Wardrobe / cupboard</text>
+<rect x="8700" y="1960" width="2170" height="1060" fill="#232323" stroke="#3a3a3a" stroke-width="30"/>
+<text x="9785.0" y="2580.0" text-anchor="middle" font-size="240" fill="#6f6f6f">Island</text>
+<rect x="9320" y="4470" width="890" height="900" fill="#5a2e1e" stroke="#3a3a3a" stroke-width="30"/>
+<text x="9765.0" y="5010.0" text-anchor="middle" font-size="240" fill="#6f6f6f">Fire</text>
+<text x="1465.0" y="860" text-anchor="middle" font-size="300" font-weight="500" fill="#9b9b9b">Bed 2 · Office</text>
+<text x="3860.0" y="860" text-anchor="middle" font-size="300" font-weight="500" fill="#9b9b9b">Laundry / WC</text>
+<text x="6020.0" y="860" text-anchor="middle" font-size="300" font-weight="500" fill="#9b9b9b">Bath</text>
+<text x="4975.0" y="3000" text-anchor="middle" font-size="300" font-weight="500" fill="#9b9b9b">Hallway</text>
+<text x="2095.0" y="5750" text-anchor="middle" font-size="300" font-weight="500" fill="#9b9b9b">Bed 1 · Main bedroom</text>
+<text x="5605.0" y="5650" text-anchor="middle" font-size="300" font-weight="500" fill="#9b9b9b">Bed 3 · Guest</text>
+<text x="9545.0" y="860" text-anchor="middle" font-size="300" font-weight="500" fill="#9b9b9b">Lounge / Kitchen</text>
+<rect x="850" y="0" width="850" height="160" fill="#4f8fd6"/>
+<rect x="6170" y="0" width="980" height="160" fill="#4f8fd6"/>
+<rect x="8790" y="0" width="1850" height="160" fill="#4f8fd6"/>
+<rect x="11910" y="2700" width="160" height="1700" fill="#4f8fd6"/>
+<rect x="270" y="8900" width="2500" height="160" fill="#4f8fd6"/>
+<rect x="5040" y="8900" width="1810" height="160" fill="#4f8fd6"/>
+<rect x="9620" y="8900" width="1820" height="160" fill="#4f8fd6"/>
+<rect x="0" y="4345" width="160" height="805" fill="#4f8fd6"/>
+<rect x="0" y="5640" width="160" height="1010" fill="#4f8fd6"/>
+</svg>

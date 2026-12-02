@@ -1,0 +1,209 @@
+{
+  "type": "picture-elements",
+  "image": "/local/floorplan.svg?v=6",
+  "dark_mode_image": "/local/floorplan.svg?v=6",
+  "elements": [
+    {
+      "type": "state-icon",
+      "entity": "binary_sensor.front_door_contact",
+      "title": "Front door",
+      "tap_action": {
+        "action": "more-info"
+      },
+      "style": {
+        "left": "85.48%",
+        "top": "83.15%",
+        "--mdc-icon-size": "26px",
+        "background": "rgba(17,17,17,0.85)",
+        "border-radius": "50%"
+      }
+    },
+    {
+      "type": "state-icon",
+      "entity": "binary_sensor.side_door_contact",
+      "title": "Side door",
+      "tap_action": {
+        "action": "more-info"
+      },
+      "style": {
+        "left": "97.00%",
+        "top": "34.50%",
+        "--mdc-icon-size": "26px",
+        "background": "rgba(17,17,17,0.85)",
+        "border-radius": "50%"
+      }
+    },
+    {
+      "type": "state-icon",
+      "entity": "binary_sensor.bedroom_slider_contact",
+      "title": "Bedroom slider",
+      "tap_action": {
+        "action": "more-info"
+      },
+      "style": {
+        "left": "14.36%",
+        "top": "83.15%",
+        "--mdc-icon-size": "26px",
+        "background": "rgba(17,17,17,0.85)",
+        "border-radius": "50%"
+      }
+    },
+    {
+      "type": "state-icon",
+      "entity": "binary_sensor.main_bedroom_contact",
+      "title": "Main bedroom",
+      "tap_action": {
+        "action": "more-info"
+      },
+      "style": {
+        "left": "29.40%",
+        "top": "35.62%",
+        "--mdc-icon-size": "26px",
+        "background": "rgba(17,17,17,0.85)",
+        "border-radius": "50%"
+      }
+    },
+    {
+      "type": "state-icon",
+      "entity": "binary_sensor.guest_bedroom_contact",
+      "title": "Guest bedroom",
+      "tap_action": {
+        "action": "more-info"
+      },
+      "style": {
+        "left": "39.46%",
+        "top": "35.62%",
+        "--mdc-icon-size": "26px",
+        "background": "rgba(17,17,17,0.85)",
+        "border-radius": "50%"
+      }
+    },
+    {
+      "type": "state-icon",
+      "entity": "binary_sensor.office_contact",
+      "title": "Office",
+      "tap_action": {
+        "action": "more-info"
+      },
+      "style": {
+        "left": "24.59%",
+        "top": "30.69%",
+        "--mdc-icon-size": "26px",
+        "background": "rgba(17,17,17,0.85)",
+        "border-radius": "50%"
+      }
+    },
+    {
+      "type": "state-icon",
+      "entity": "binary_sensor.hallway_contact",
+      "title": "Hallway",
+      "tap_action": {
+        "action": "more-info"
+      },
+      "style": {
+        "left": "58.68%",
+        "top": "30.69%",
+        "--mdc-icon-size": "26px",
+        "background": "rgba(17,17,17,0.85)",
+        "border-radius": "50%"
+      }
+    },
+    {
+      "type": "state-icon",
+      "entity": "climate.main_bedroom_heat_pump",
+      "title": "Heat pump",
+      "tap_action": {
+        "action": "more-info"
+      },
+      "style": {
+        "left": "18.94%",
+        "top": "62.72%",
+        "--mdc-icon-size": "36px"
+      }
+    },
+    {
+      "type": "state-label",
+      "entity": "climate.main_bedroom_heat_pump",
+      "prefix": "",
+      "style": {
+        "left": "18.94%",
+        "top": "68.55%",
+        "color": "var(--primary-text-color)",
+        "font-size": "13px",
+        "font-weight": "500",
+        "white-space": "nowrap",
+        "padding": "0"
+      }
+    },
+    {
+      "type": "state-label",
+      "entity": "sensor.main_bedroom_heat_pump_temperature",
+      "prefix": "",
+      "style": {
+        "left": "14.60%",
+        "top": "73.92%",
+        "color": "var(--primary-text-color)",
+        "font-size": "20px",
+        "font-weight": "500",
+        "white-space": "nowrap",
+        "padding": "0"
+      }
+    },
+    {
+      "type": "state-label",
+      "entity": "sensor.main_bedroom_heat_pump_humidity",
+      "prefix": "",
+      "style": {
+        "left": "24.07%",
+        "top": "73.92%",
+        "color": "var(--primary-text-color)",
+        "font-size": "16px",
+        "font-weight": "500",
+        "white-space": "nowrap",
+        "padding": "0"
+      }
+    },
+    {
+      "type": "icon",
+      "icon": "mdi:thermometer",
+      "entity": "sensor.outdoor_temperature",
+      "tap_action": {
+        "action": "more-info"
+      },
+      "style": {
+        "left": "38.67%",
+        "top": "90.59%",
+        "color": "var(--secondary-text-color)",
+        "--mdc-icon-size": "22px"
+      }
+    },
+    {
+      "type": "state-label",
+      "entity": "sensor.outdoor_temperature",
+      "prefix": "",
+      "style": {
+        "left": "46.17%",
+        "top": "90.59%",
+        "color": "var(--primary-text-color)",
+        "font-size": "20px",
+        "font-weight": "500",
+        "white-space": "nowrap",
+        "padding": "0"
+      }
+    },
+    {
+      "type": "state-label",
+      "entity": "sensor.outdoor_humidity",
+      "prefix": "",
+      "style": {
+        "left": "54.85%",
+        "top": "90.59%",
+        "color": "var(--primary-text-color)",
+        "font-size": "16px",
+        "font-weight": "500",
+        "white-space": "nowrap",
+        "padding": "0"
+      }
+    }
+  ]
+}

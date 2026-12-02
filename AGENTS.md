@@ -104,6 +104,11 @@ proxmox/                 Current Proxmox state (source of truth)
     docker/homepage.env             Homepage widget API keys/passwords (ENCRYPTED via transcrypt)
     docker/homepage/*.yaml          Homepage config (services, settings, widgets)
     docker/homepage.md              dashboard layout, credentials table, how to add keys/tiles
+    haos/README.md                  HAOS access, integrations, tracked config blocks
+    haos/zigbee.sh                  Zigbee2MQTT from the Mac: pair, rename, learn IR codes
+    haos/smartir/                   heat pump: Toshiba IR code generator + SmartIR code file + climate block
+    haos/dashboards/                Sensors dashboard config + floor plan generator (SVG)
+    haos/themes/dark.yaml           Dark theme used by the Sensors dashboard
   host/                  Bare-metal host services (node_exporter, pve-exporter;
                          pve.yml ENCRYPTED via transcrypt)
   scripts/snapshot.sh    Pull live guest/app config back into the repo

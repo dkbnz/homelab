@@ -1,0 +1,516 @@
+{
+  "title": "Sensors",
+  "views": [
+    {
+      "title": "Sensors",
+      "path": "sensors",
+      "type": "sections",
+      "max_columns": 3,
+      "sections": [
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Doors & windows",
+              "icon": "mdi:door"
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.front_door_contact",
+              "name": "Front door"
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.side_door_contact",
+              "name": "Side door"
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.hallway_contact",
+              "name": "Hallway"
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.bedroom_slider_contact",
+              "name": "Bedroom slider"
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.main_bedroom_contact",
+              "name": "Main bedroom"
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.guest_bedroom_contact",
+              "name": "Guest bedroom"
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.office_contact",
+              "name": "Office"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Main bedroom heat pump",
+              "icon": "mdi:heat-pump"
+            },
+            {
+              "type": "thermostat",
+              "entity": "climate.main_bedroom_heat_pump",
+              "name": "Heat pump",
+              "show_current_as_primary": false,
+              "features": [
+                {
+                  "type": "climate-hvac-modes",
+                  "hvac_modes": [
+                    "off",
+                    "heat",
+                    "cool",
+                    "dry",
+                    "fan_only",
+                    "auto"
+                  ]
+                },
+                {
+                  "type": "climate-fan-modes",
+                  "style": "dropdown"
+                }
+              ]
+            },
+            {
+              "type": "tile",
+              "entity": "sensor.main_bedroom_heat_pump_temperature",
+              "name": "Room temperature"
+            },
+            {
+              "type": "tile",
+              "entity": "sensor.main_bedroom_heat_pump_humidity",
+              "name": "Room humidity"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Outdoor",
+              "icon": "mdi:weather-partly-cloudy"
+            },
+            {
+              "type": "tile",
+              "entity": "sensor.outdoor_temperature",
+              "name": "Temperature"
+            },
+            {
+              "type": "tile",
+              "entity": "sensor.outdoor_humidity",
+              "name": "Humidity"
+            },
+            {
+              "type": "tile",
+              "entity": "input_select.temperature_span",
+              "name": "Span",
+              "grid_options": {
+                "columns": "full"
+              },
+              "features": [
+                {
+                  "type": "select-options"
+                }
+              ],
+              "features_position": "inline"
+            },
+            {
+              "type": "history-graph",
+              "title": "Temperature, last 6 hours",
+              "hours_to_show": 6,
+              "grid_options": {
+                "columns": "full"
+              },
+              "entities": [
+                {
+                  "entity": "sensor.outdoor_temperature",
+                  "name": "Outdoor"
+                },
+                {
+                  "entity": "sensor.main_bedroom_heat_pump_temperature",
+                  "name": "Main bedroom"
+                }
+              ],
+              "visibility": [
+                {
+                  "condition": "state",
+                  "entity": "input_select.temperature_span",
+                  "state": "6 hours"
+                }
+              ]
+            },
+            {
+              "type": "history-graph",
+              "title": "Temperature, last 24 hours",
+              "hours_to_show": 24,
+              "grid_options": {
+                "columns": "full"
+              },
+              "entities": [
+                {
+                  "entity": "sensor.outdoor_temperature",
+                  "name": "Outdoor"
+                },
+                {
+                  "entity": "sensor.main_bedroom_heat_pump_temperature",
+                  "name": "Main bedroom"
+                }
+              ],
+              "visibility": [
+                {
+                  "condition": "state",
+                  "entity": "input_select.temperature_span",
+                  "state": "24 hours"
+                }
+              ]
+            },
+            {
+              "type": "history-graph",
+              "title": "Temperature, last 7 days",
+              "hours_to_show": 168,
+              "grid_options": {
+                "columns": "full"
+              },
+              "entities": [
+                {
+                  "entity": "sensor.outdoor_temperature",
+                  "name": "Outdoor"
+                },
+                {
+                  "entity": "sensor.main_bedroom_heat_pump_temperature",
+                  "name": "Main bedroom"
+                }
+              ],
+              "visibility": [
+                {
+                  "condition": "state",
+                  "entity": "input_select.temperature_span",
+                  "state": "7 days"
+                }
+              ]
+            },
+            {
+              "type": "history-graph",
+              "title": "Temperature, last 30 days",
+              "hours_to_show": 720,
+              "grid_options": {
+                "columns": "full"
+              },
+              "entities": [
+                {
+                  "entity": "sensor.outdoor_temperature",
+                  "name": "Outdoor"
+                },
+                {
+                  "entity": "sensor.main_bedroom_heat_pump_temperature",
+                  "name": "Main bedroom"
+                }
+              ],
+              "visibility": [
+                {
+                  "condition": "state",
+                  "entity": "input_select.temperature_span",
+                  "state": "30 days"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "heading": "Batteries",
+              "heading_style": "subtitle",
+              "icon": "mdi:battery"
+            },
+            {
+              "type": "entities",
+              "grid_options": {
+                "columns": "full"
+              },
+              "state_color": true,
+              "entities": [
+                {
+                  "entity": "sensor.front_door_battery",
+                  "name": "Front door"
+                },
+                {
+                  "entity": "sensor.side_door_battery",
+                  "name": "Side door"
+                },
+                {
+                  "entity": "sensor.hallway_battery",
+                  "name": "Hallway"
+                },
+                {
+                  "entity": "sensor.bedroom_slider_battery",
+                  "name": "Bedroom slider"
+                },
+                {
+                  "entity": "sensor.main_bedroom_battery",
+                  "name": "Main bedroom"
+                },
+                {
+                  "entity": "sensor.guest_bedroom_battery",
+                  "name": "Guest bedroom"
+                },
+                {
+                  "entity": "sensor.office_battery",
+                  "name": "Office"
+                },
+                {
+                  "entity": "sensor.outdoor_battery",
+                  "name": "Outdoor"
+                },
+                {
+                  "entity": "sensor.main_bedroom_heat_pump_battery",
+                  "name": "Heat pump IR blaster"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "theme": "Dark",
+      "icon": "mdi:view-dashboard"
+    },
+    {
+      "title": "Floor plan",
+      "path": "floor-plan",
+      "icon": "mdi:floor-plan",
+      "type": "sections",
+      "max_columns": 2,
+      "theme": "Dark",
+      "sections": [
+        {
+          "type": "grid",
+          "column_span": 2,
+          "cards": [
+            {
+              "type": "picture-elements",
+              "image": "/local/floorplan.svg?v=6",
+              "dark_mode_image": "/local/floorplan.svg?v=6",
+              "elements": [
+                {
+                  "type": "state-icon",
+                  "entity": "binary_sensor.front_door_contact",
+                  "title": "Front door",
+                  "tap_action": {
+                    "action": "more-info"
+                  },
+                  "style": {
+                    "left": "85.48%",
+                    "top": "83.15%",
+                    "--mdc-icon-size": "26px",
+                    "background": "rgba(17,17,17,0.85)",
+                    "border-radius": "50%"
+                  }
+                },
+                {
+                  "type": "state-icon",
+                  "entity": "binary_sensor.side_door_contact",
+                  "title": "Side door",
+                  "tap_action": {
+                    "action": "more-info"
+                  },
+                  "style": {
+                    "left": "97.00%",
+                    "top": "34.50%",
+                    "--mdc-icon-size": "26px",
+                    "background": "rgba(17,17,17,0.85)",
+                    "border-radius": "50%"
+                  }
+                },
+                {
+                  "type": "state-icon",
+                  "entity": "binary_sensor.bedroom_slider_contact",
+                  "title": "Bedroom slider",
+                  "tap_action": {
+                    "action": "more-info"
+                  },
+                  "style": {
+                    "left": "14.36%",
+                    "top": "83.15%",
+                    "--mdc-icon-size": "26px",
+                    "background": "rgba(17,17,17,0.85)",
+                    "border-radius": "50%"
+                  }
+                },
+                {
+                  "type": "state-icon",
+                  "entity": "binary_sensor.main_bedroom_contact",
+                  "title": "Main bedroom",
+                  "tap_action": {
+                    "action": "more-info"
+                  },
+                  "style": {
+                    "left": "29.40%",
+                    "top": "35.62%",
+                    "--mdc-icon-size": "26px",
+                    "background": "rgba(17,17,17,0.85)",
+                    "border-radius": "50%"
+                  }
+                },
+                {
+                  "type": "state-icon",
+                  "entity": "binary_sensor.guest_bedroom_contact",
+                  "title": "Guest bedroom",
+                  "tap_action": {
+                    "action": "more-info"
+                  },
+                  "style": {
+                    "left": "39.46%",
+                    "top": "35.62%",
+                    "--mdc-icon-size": "26px",
+                    "background": "rgba(17,17,17,0.85)",
+                    "border-radius": "50%"
+                  }
+                },
+                {
+                  "type": "state-icon",
+                  "entity": "binary_sensor.office_contact",
+                  "title": "Office",
+                  "tap_action": {
+                    "action": "more-info"
+                  },
+                  "style": {
+                    "left": "24.59%",
+                    "top": "30.69%",
+                    "--mdc-icon-size": "26px",
+                    "background": "rgba(17,17,17,0.85)",
+                    "border-radius": "50%"
+                  }
+                },
+                {
+                  "type": "state-icon",
+                  "entity": "binary_sensor.hallway_contact",
+                  "title": "Hallway",
+                  "tap_action": {
+                    "action": "more-info"
+                  },
+                  "style": {
+                    "left": "58.68%",
+                    "top": "30.69%",
+                    "--mdc-icon-size": "26px",
+                    "background": "rgba(17,17,17,0.85)",
+                    "border-radius": "50%"
+                  }
+                },
+                {
+                  "type": "state-icon",
+                  "entity": "climate.main_bedroom_heat_pump",
+                  "title": "Heat pump",
+                  "tap_action": {
+                    "action": "more-info"
+                  },
+                  "style": {
+                    "left": "18.94%",
+                    "top": "62.72%",
+                    "--mdc-icon-size": "36px"
+                  }
+                },
+                {
+                  "type": "state-label",
+                  "entity": "climate.main_bedroom_heat_pump",
+                  "prefix": "",
+                  "style": {
+                    "left": "18.94%",
+                    "top": "68.55%",
+                    "color": "var(--primary-text-color)",
+                    "font-size": "13px",
+                    "font-weight": "500",
+                    "white-space": "nowrap",
+                    "padding": "0"
+                  }
+                },
+                {
+                  "type": "state-label",
+                  "entity": "sensor.main_bedroom_heat_pump_temperature",
+                  "prefix": "",
+                  "style": {
+                    "left": "14.60%",
+                    "top": "73.92%",
+                    "color": "var(--primary-text-color)",
+                    "font-size": "20px",
+                    "font-weight": "500",
+                    "white-space": "nowrap",
+                    "padding": "0"
+                  }
+                },
+                {
+                  "type": "state-label",
+                  "entity": "sensor.main_bedroom_heat_pump_humidity",
+                  "prefix": "",
+                  "style": {
+                    "left": "24.07%",
+                    "top": "73.92%",
+                    "color": "var(--primary-text-color)",
+                    "font-size": "16px",
+                    "font-weight": "500",
+                    "white-space": "nowrap",
+                    "padding": "0"
+                  }
+                },
+                {
+                  "type": "icon",
+                  "icon": "mdi:thermometer",
+                  "entity": "sensor.outdoor_temperature",
+                  "tap_action": {
+                    "action": "more-info"
+                  },
+                  "style": {
+                    "left": "38.67%",
+                    "top": "90.59%",
+                    "color": "var(--secondary-text-color)",
+                    "--mdc-icon-size": "22px"
+                  }
+                },
+                {
+                  "type": "state-label",
+                  "entity": "sensor.outdoor_temperature",
+                  "prefix": "",
+                  "style": {
+                    "left": "46.17%",
+                    "top": "90.59%",
+                    "color": "var(--primary-text-color)",
+                    "font-size": "20px",
+                    "font-weight": "500",
+                    "white-space": "nowrap",
+                    "padding": "0"
+                  }
+                },
+                {
+                  "type": "state-label",
+                  "entity": "sensor.outdoor_humidity",
+                  "prefix": "",
+                  "style": {
+                    "left": "54.85%",
+                    "top": "90.59%",
+                    "color": "var(--primary-text-color)",
+                    "font-size": "16px",
+                    "font-weight": "500",
+                    "white-space": "nowrap",
+                    "padding": "0"
+                  }
+                }
+              ],
+              "grid_options": {
+                "columns": "full"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
